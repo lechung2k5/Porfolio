@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Lê Công Chung - Fullstack Developer Intern (Harvard CV)</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 12mm 13mm;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: 'Times New Roman', Georgia, serif;
+        font-size: 10pt;
+        line-height: 1.15;
+        color: #111111;
+        background: #ffffff;
+      }
+      a {
+        color: #111111;
+        text-decoration: underline;
+      }
+      .header {
+        text-align: center;
+        margin-bottom: 6pt;
+      }
+      .header h1 {
+        font-size: 18pt;
+        font-weight: 700;
+        letter-spacing: 0.6px;
+        text-transform: uppercase;
+        margin-bottom: 2pt;
+      }
+      .header .subtitle {
+        font-size: 11pt;
+        font-weight: 700;
+        margin-bottom: 2pt;
+      }
+      .header .contact {
+        font-size: 9.5pt;
+        color: #222222;
+      }
+      .header .contact a {
+        text-decoration: none;
+      }
+      .section {
+        margin-top: 7pt;
+      }
+      .section-title {
+        font-size: 11pt;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.4px;
+        border-bottom: 1px solid #111111;
+        padding-bottom: 1.5pt;
+        margin-bottom: 4pt;
+      }
+      .summary {
+        text-align: justify;
+        font-size: 10pt;
+      }
+      .row-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 8px;
+      }
+      .row-title {
+        font-weight: 700;
+        font-size: 11pt;
+      }
+      .row-right {
+        font-size: 9.5pt;
+        font-style: italic;
+        white-space: nowrap;
+      }
+      .row-sub {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        font-style: italic;
+        font-size: 9.5pt;
+        margin-bottom: 2pt;
+      }
+      .entry {
+        margin-bottom: 6pt;
+      }
+      .entry:last-child {
+        margin-bottom: 0;
+      }
+      ul {
+        padding-left: 15pt;
+        margin-top: 1.5pt;
+      }
+      li {
+        margin-bottom: 1.5pt;
+        text-align: justify;
+        font-size: 10pt;
+      }
+      .tech-line {
+        font-size: 9.5pt;
+        margin-top: 1.5pt;
+      }
+      .skills-list p {
+        margin-bottom: 2pt;
+        font-size: 10pt;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <h1>LÊ CÔNG CHUNG</h1>
+      <div class="subtitle">Fullstack Developer Intern &middot; TypeScript / NestJS / React</div>
+      <div class="contact">
+        TP. Hồ Chí Minh &bull; 0377 019 958 &bull;
+        <a href="mailto:lechung020905@gmail.com">lechung020905@gmail.com</a> &bull;
+        <a href="https://github.com/lechung2k5">github.com/lechung2k5</a> &bull;
+        <a href="https://linkedin.com/in/lechung205">linkedin.com/in/lechung205</a>
+      </div>
+    </header>
+
+    <!-- TÓM TẮT -->
+    <section class="section">
+      <div class="section-title">Tóm tắt</div>
+      <p class="summary">
+        Sinh viên năm 4 ngành Kỹ thuật Phần mềm (IUH) định hướng Full-stack Developer. Có kinh nghiệm thiết kế và
+        triển khai các hệ thống Real-time (Socket.IO, MQTT), tích hợp IoT và kiến trúc Monorepo trên AWS (EC2,
+        DynamoDB, S3) kết hợp Redis và Docker.
+      </p>
+    </section>
+
+    <!-- HỌC VẤN -->
+    <section class="section">
+      <div class="section-title">Học vấn</div>
+      <div class="entry">
+        <div class="row-header">
+          <span class="row-title">Đại học Công nghiệp TP. Hồ Chí Minh (IUH)</span>
+          <span class="row-right">09/2023 – Dự kiến 06/2027</span>
+        </div>
+        <div class="row-sub">
+          <span>Ngành Kỹ thuật Phần mềm (Lớp DHKTPM19ATT) &bull; GPA: 3.1/4.0</span>
+          <span>TP. Hồ Chí Minh</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- DỰ ÁN NỔI BẬT -->
+    <section class="section">
+      <div class="section-title">Dự án nổi bật</div>
+
+      <div class="entry">
+        <div class="row-header">
+          <span class="row-title">CityMart — Hệ thống Quản lý Kho Thực phẩm Thông minh</span>
+          <span class="row-right">Nhóm 2 thành viên &bull; 08/2026 – nay</span>
+        </div>
+        <div class="row-sub">
+          <span>Fullstack &amp; IoT Integration Developer (Khóa luận tốt nghiệp)</span>
+          <span>
+            <a href="https://smartwarehouse-kltn.duckdns.org/">Live Demo</a> &bull;
+            <a href="https://github.com/Chituongnguyen24/SmartWarehouse">GitHub</a>
+          </span>
+        </div>
+        <ul>
+          <li>Trực tiếp phụ trách luồng xuất kho theo hạn sử dụng FEFO theo từng mã lô trên PostgreSQL trong kiến trúc Monorepo (NestJS, Next.js, React, Expo).</li>
+          <li>Xây dựng pipeline cảm biến ESP32 &rarr; Mosquitto MQTT &rarr; RabbitMQ giám sát 4 vùng nhiệt độ (-22°C đến 25°C), tự động phát cảnh báo khi nhiệt độ vượt ngưỡng liên tục trên 60 giây.</li>
+          <li>Phối hợp xây dựng giao diện mô phỏng kho 3D bằng Three.js và trực tiếp triển khai hệ thống (Web Dashboard, Customer Web, Mobile Apps) lên AWS EC2 bằng Docker Compose.</li>
+        </ul>
+        <div class="tech-line"><strong>Công nghệ:</strong> NestJS, Next.js, React, Three.js, Expo, PostgreSQL, RabbitMQ, MQTT/ESP32, Docker</div>
+      </div>
+
+      <div class="entry">
+        <div class="row-header">
+          <span class="row-title">PhuiScore — Nền tảng Dữ liệu Bóng đá Thời gian thực</span>
+          <span class="row-right">Dự án cá nhân &bull; 02/2026 – nay</span>
+        </div>
+        <div class="row-sub">
+          <span>Fullstack Developer</span>
+          <span>
+            <a href="https://phuiscore-web-next-9n3b.vercel.app">Live Demo</a> &bull;
+            <a href="https://github.com/lechung2k5/phuiscore-web">GitHub</a>
+          </span>
+        </div>
+        <ul>
+          <li>Xây dựng hệ thống crawler tự động thu thập lịch thi đấu và bảng xếp hạng vào AWS DynamoDB, thay thế quy trình nhập liệu thủ công cho các giải đấu phong trào.</li>
+          <li>Phát triển tính năng đồng bộ tỉ số, đồng hồ trận đấu thời gian thực qua Socket.IO và tích hợp nhúng luồng livestream đa nền tảng; đã áp dụng thực tế cho giải đấu 8 đội với khoảng 100 người dùng truy cập.</li>
+          <li>Tổ chức mã nguồn theo Turborepo Monorepo (Next.js, Node.js, TypeScript) và triển khai production trên Vercel.</li>
+        </ul>
+        <div class="tech-line"><strong>Công nghệ:</strong> Next.js, Node.js, TypeScript, Socket.IO, AWS DynamoDB, Turborepo</div>
+      </div>
+
+      <div class="entry">
+        <div class="row-header">
+          <span class="row-title">ZaloEdu (EnuNest) — Nền tảng Giao tiếp &amp; Học tập Trực tuyến</span>
+          <span class="row-right">Nhóm 4 thành viên &bull; 03/2026 – 06/2026</span>
+        </div>
+        <div class="row-sub">
+          <span>Team Lead &amp; Fullstack Developer</span>
+          <span>
+            <a href="https://zalo-for-education-web.vercel.app">Live Demo</a> &bull;
+            <a href="https://github.com/lechung2k5/ZaloForEducation">GitHub</a>
+          </span>
+        </div>
+        <ul>
+          <li>Phụ trách kiến trúc Monorepo (NestJS, React, React Native) và thiết kế Single-Table DynamoDB + Redis cache, đồng bộ TypeScript DTO giữa Web, Mobile và Backend.</li>
+          <li>Phát triển các module cốt lõi trong hơn 40 chức năng của hệ thống: nhắn tin real-time, gọi video (AWS Chime), trợ lý AI (OpenRouter), quản lý phiên đa thiết bị, AWS S3 và Email OTP.</li>
+        </ul>
+        <div class="tech-line"><strong>Công nghệ:</strong> NestJS, React, React Native, Socket.IO, Redis, AWS (DynamoDB, Chime, S3), OpenRouter</div>
+      </div>
+    </section>
+
+    <!-- KINH NGHIỆM & HOẠT ĐỘNG -->
+    <section class="section">
+      <div class="section-title">Kinh nghiệm &amp; Hoạt động</div>
+      <div class="entry">
+        <div class="row-header">
+          <span class="row-title">Bóng Đá Số Media</span>
+          <span class="row-right">02/2024 – nay</span>
+        </div>
+        <div class="row-sub">
+          <span>Fullstack &amp; Broadcast Tooling Developer</span>
+          <span>TP. Hồ Chí Minh</span>
+        </div>
+        <ul>
+          <li>Phát triển hệ thống web quản lý giải đấu và công cụ hiển thị overlay livestream đồng bộ thời gian thực qua WebSocket cho OBS Studio / vMix, phục vụ phát sóng trực tiếp các giải đấu đạt 10.000+ lượt xem.</li>
+          <li>Phối hợp thiết kế gói đồ họa truyền hình và trực tiếp vận hành kỹ thuật phát sóng, rèn luyện khả năng phối hợp nhóm và xử lý sự cố nhanh dưới áp lực thời gian thực.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- KỸ NĂNG KỸ THUẬT -->
+    <section class="section">
+      <div class="section-title">Kỹ năng kỹ thuật</div>
+      <div class="skills-list">
+        <p><strong>Thành thạo / Dùng chính:</strong> TypeScript, JavaScript, React, Next.js, NestJS, Node.js, PostgreSQL, AWS DynamoDB, RabbitMQ, Socket.IO, Docker, Git/GitHub</p>
+        <p><strong>Đã từng áp dụng trong dự án:</strong> React Native (Expo), Redis, MQTT/ESP32, Three.js, AWS (S3, EC2, Chime), Turborepo, Vercel</p>
+        <p><strong>Ngoại ngữ:</strong> Tiếng Anh (đọc hiểu tài liệu kỹ thuật)</p>
+      </div>
+    </section>
+  </body>
+</html>

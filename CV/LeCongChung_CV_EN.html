@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Le Cong Chung - Fullstack Developer Intern (Harvard CV)</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 12mm 13mm;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: 'Times New Roman', Georgia, serif;
+        font-size: 10pt;
+        line-height: 1.15;
+        color: #111111;
+        background: #ffffff;
+      }
+      a {
+        color: #111111;
+        text-decoration: underline;
+      }
+      .header {
+        text-align: center;
+        margin-bottom: 6pt;
+      }
+      .header h1 {
+        font-size: 18pt;
+        font-weight: 700;
+        letter-spacing: 0.6px;
+        text-transform: uppercase;
+        margin-bottom: 2pt;
+      }
+      .header .subtitle {
+        font-size: 11pt;
+        font-weight: 700;
+        margin-bottom: 2pt;
+      }
+      .header .contact {
+        font-size: 9.5pt;
+        color: #222222;
+      }
+      .header .contact a {
+        text-decoration: none;
+      }
+      .section {
+        margin-top: 7pt;
+      }
+      .section-title {
+        font-size: 11pt;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.4px;
+        border-bottom: 1px solid #111111;
+        padding-bottom: 1.5pt;
+        margin-bottom: 4pt;
+      }
+      .summary {
+        text-align: justify;
+        font-size: 10pt;
+      }
+      .row-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 8px;
+      }
+      .row-title {
+        font-weight: 700;
+        font-size: 11pt;
+      }
+      .row-right {
+        font-size: 9.5pt;
+        font-style: italic;
+        white-space: nowrap;
+      }
+      .row-sub {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        font-style: italic;
+        font-size: 9.5pt;
+        margin-bottom: 2pt;
+      }
+      .entry {
+        margin-bottom: 6pt;
+      }
+      .entry:last-child {
+        margin-bottom: 0;
+      }
+      ul {
+        padding-left: 15pt;
+        margin-top: 1.5pt;
+      }
+      li {
+        margin-bottom: 1.5pt;
+        text-align: justify;
+        font-size: 10pt;
+      }
+      .tech-line {
+        font-size: 9.5pt;
+        margin-top: 1.5pt;
+      }
+      .skills-list p {
+        margin-bottom: 2pt;
+        font-size: 10pt;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <h1>LE CONG CHUNG</h1>
+      <div class="subtitle">Full-stack Developer Intern &middot; TypeScript / NestJS / React</div>
+      <div class="contact">
+        Ho Chi Minh City, Vietnam &bull; +84 377 019 958 &bull;
+        <a href="mailto:lechung020905@gmail.com">lechung020905@gmail.com</a> &bull;
+        <a href="https://github.com/lechung2k5">github.com/lechung2k5</a> &bull;
+        <a href="https://linkedin.com/in/lechung205">linkedin.com/in/lechung205</a>
+      </div>
+    </header>
+
+    <!-- SUMMARY -->
+    <section class="section">
+      <div class="section-title">Summary</div>
+      <p class="summary">
+        Final-year Software Engineering student (IUH) focused on Full-stack Development. Experienced in designing and
+        deploying <span style="white-space: nowrap">real-time</span> systems (Socket.IO, MQTT), IoT integrations, and
+        Monorepo architectures on AWS (EC2, DynamoDB, S3), Redis, and Docker.
+      </p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section">
+      <div class="section-title">Education</div>
+      <div class="entry">
+        <div class="row-header">
+          <span class="row-title">Industrial University of Ho Chi Minh City (IUH)</span>
+          <span class="row-right">09/2023 – Expected 06/2027</span>
+        </div>
+        <div class="row-sub">
+          <span>B.Eng. in Software Engineering (Class DHKTPM19ATT) &bull; GPA: 3.1/4.0</span>
+          <span>Ho Chi Minh City</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section class="section">
+      <div class="section-title">Projects</div>
+
+      <div class="entry">
+        <div class="row-header">
+          <span class="row-title">CityMart — Smart Food Warehouse Management System</span>
+          <span class="row-right">Team of 2 &bull; 08/2026 – Present</span>
+        </div>
+        <div class="row-sub">
+          <span>Full-stack &amp; IoT Integration Developer (Graduation Thesis)</span>
+          <span>
+            <a href="https://smartwarehouse-kltn.duckdns.org/">Live Demo</a> &bull;
+            <a href="https://github.com/Chituongnguyen24/SmartWarehouse">GitHub</a>
+          </span>
+        </div>
+        <ul>
+          <li>Owned FEFO (First Expired, First Out) outbound dispatching and batch-level inventory tracking on PostgreSQL within a Monorepo architecture (NestJS, Next.js, React, Expo).</li>
+          <li>Built an ESP32 &rarr; Mosquitto MQTT &rarr; RabbitMQ telemetry pipeline monitoring 4 temperature zones (-22&deg;C to 25&deg;C), triggering automated alerts when thresholds are continuously exceeded for over 60 seconds.</li>
+          <li>Collaborated on a Three.js 3D warehouse visualization and deployed the system (Web Dashboard, Customer Web, Mobile Apps) to AWS EC2 using Docker Compose.</li>
+        </ul>
+        <div class="tech-line"><strong>Tech Stack:</strong> NestJS, Next.js, React, Three.js, Expo, PostgreSQL, RabbitMQ, MQTT/ESP32, Docker</div>
+      </div>
+
+      <div class="entry">
+        <div class="row-header">
+          <span class="row-title">PhuiScore — Real-time Football Data Platform</span>
+          <span class="row-right">Personal Project &bull; 02/2026 – Present</span>
+        </div>
+        <div class="row-sub">
+          <span>Full-stack Developer</span>
+          <span>
+            <a href="https://phuiscore-web-next-9n3b.vercel.app">Live Demo</a> &bull;
+            <a href="https://github.com/lechung2k5/phuiscore-web">GitHub</a>
+          </span>
+        </div>
+        <ul>
+          <li>Built an automated API crawler ingesting match schedules and standings into AWS DynamoDB, replacing manual data entry for local tournaments.</li>
+          <li>Developed real-time scoreboard/match-clock synchronization via Socket.IO and multi-platform livestream embedding; deployed for a live 8-team tournament serving ~100 users.</li>
+          <li>Structured the codebase as a Turborepo Monorepo (Next.js, Node.js, TypeScript) and deployed to production on Vercel.</li>
+        </ul>
+        <div class="tech-line"><strong>Tech Stack:</strong> Next.js, Node.js, TypeScript, Socket.IO, AWS DynamoDB, Turborepo</div>
+      </div>
+
+      <div class="entry">
+        <div class="row-header">
+          <span class="row-title">ZaloEdu (EnuNest) — Online Education &amp; Messaging Platform</span>
+          <span class="row-right">Team of 4 &bull; 03/2026 – 06/2026</span>
+        </div>
+        <div class="row-sub">
+          <span>Team Lead &amp; Full-stack Developer</span>
+          <span>
+            <a href="https://zalo-for-education-web.vercel.app">Live Demo</a> &bull;
+            <a href="https://github.com/lechung2k5/ZaloForEducation">GitHub</a>
+          </span>
+        </div>
+        <ul>
+          <li>Architected a Monorepo (NestJS, React, React Native) and designed a Single-Table DynamoDB schema with Redis caching, sharing TypeScript DTOs across Web, Mobile, and Backend.</li>
+          <li>Implemented core modules across 40+ features: real-time messaging, AWS Chime video calls, OpenRouter AI assistant, multi-device sessions, AWS S3 uploads, and Email OTP.</li>
+        </ul>
+        <div class="tech-line"><strong>Tech Stack:</strong> NestJS, React, React Native, Socket.IO, Redis, AWS (DynamoDB, Chime, S3), OpenRouter</div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & ACTIVITIES -->
+    <section class="section">
+      <div class="section-title">Experience</div>
+      <div class="entry">
+        <div class="row-header">
+          <span class="row-title">Bong Da So Media (Football Livestream Media)</span>
+          <span class="row-right">02/2024 – Present</span>
+        </div>
+        <div class="row-sub">
+          <span>Full-stack &amp; Broadcast Tooling Developer</span>
+          <span>Ho Chi Minh City</span>
+        </div>
+        <ul>
+          <li>Built tournament management web apps and real-time WebSocket livestream overlay tools for OBS Studio / vMix, powering live broadcasts reaching 10,000+ cumulative views.</li>
+          <li>Collaborated on broadcast graphics and operated live-streaming production, strengthening team coordination and rapid troubleshooting under real-time pressure.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+    <section class="section">
+      <div class="section-title">Technical Skills</div>
+      <div class="skills-list">
+        <p><strong>Proficient / Primary:</strong> TypeScript, JavaScript, React, Next.js, NestJS, Node.js, PostgreSQL, AWS DynamoDB, RabbitMQ, Socket.IO, Docker, Git/GitHub</p>
+        <p><strong>Used in Projects:</strong> React Native (Expo), Redis, MQTT/ESP32, Three.js, AWS (S3, EC2, Chime), Turborepo, Vercel</p>
+        <p><strong>Languages:</strong> Vietnamese (Native), English (technical reading)</p>
+      </div>
+    </section>
+  </body>
+</html>
